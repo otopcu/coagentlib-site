@@ -1,0 +1,46 @@
+site_name: CoAgentLib
+site_description: Explore how coherence-driven agents combine judgments and select plans with CoMeta and .NET.
+site_url: https://otopcu.github.io/coagentlib-site/
+repo_url: https://github.com/otopcu/coagentlib-site
+repo_name: otopcu/coagentlib-site
+edit_uri: ""
+theme:
+  name: material
+  language: en
+  logo: assets/mark.svg
+  favicon: assets/mark.svg
+  font: false
+  palette:
+    primary: custom
+    accent: custom
+  features:
+    - navigation.tabs
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+plugins:
+  - search
+extra:
+  generator: false
+copyright: CoAgentLib &nbsp;·&nbsp; Okan Topçu
+extra_css:
+  - assets/site.css
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.snippets:
+      check_paths: true
+  - toc:
+      permalink: true
+nav:
+  - Home: index.md
+  - Manuals:
+    - Overview: manuals/index.md
+    - CoMeta Editor: manuals/cometa-editor.md
+    - Programming with CoAgentLib: manuals/coagentlib.md
+  - Water sampling: examples/water-sampling.md
+  - Support: support.md
+  - Disclaimer: disclaimer.md

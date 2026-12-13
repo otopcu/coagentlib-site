@@ -1,0 +1,19 @@
+<div class="ca-demo" role="group" aria-label="Recorded water sampling decisions">
+  <div class="ca-sea">
+    <div class="ca-location"><span class="ca-scope"></span> Water sampling</div>
+    <span class="ca-map-label">Sampling point</span>
+  </div>
+  <div class="ca-controls">
+    <div class="ca-top"><strong>Acceptance threshold</strong><span>Recorded runs</span></div>
+    <fieldset class="ca-toggle" aria-label="Acceptance threshold">
+      <label><input type="radio" name="threshold" value="0.1" checked><span>0.1</span></label>
+      <label><input type="radio" name="threshold" value="0.9"><span>0.9</span></label>
+    </fieldset>
+    <div class="ca-measure"><span>Action activation</span> <strong>0.287</strong></div>
+    <div class="ca-track" aria-hidden="true"><i></i></div>
+    <div aria-live="polite" aria-atomic="true">
+      <div class="ca-accepted"><b>✓</b> Sample collected <small>Plan executed</small></div>
+      <div class="ca-rejected"><b>Ⅱ</b> No sample <small>Plan disabled</small></div>
+    </div>
+  </div>
+</div>
