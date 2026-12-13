@@ -39,8 +39,14 @@ nav:
   - Home: index.md
   - Manuals:
     - Overview: manuals/index.md
+    - "1. Your first agent": manuals/coagentlib.md
+    - "2. The agent cycle": manuals/programming/runtime.md
+    - "3. Seven coherence types": manuals/programming/reasoning.md
+    - "4. From evidence to a plan": manuals/programming/deliberation.md
+    - "5. Runtime reconfiguration": manuals/programming/revision.md
+    - "6. Feedback and learning": manuals/programming/feedback.md
+    - "7. Application integration": manuals/programming/integration.md
     - CoMeta Editor: manuals/cometa-editor.md
-    - Programming with CoAgentLib: manuals/coagentlib.md
   - Water sampling: examples/water-sampling.md
   - Support: support.md
   - Disclaimer: disclaimer.md

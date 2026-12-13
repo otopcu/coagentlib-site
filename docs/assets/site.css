@@ -21,6 +21,17 @@
 .md-typeset h1,.md-typeset h2,.md-typeset h3 {color:var(--ink);font-weight:700;line-height:1.16;letter-spacing:-.035em}
 .md-typeset h1 {margin-bottom: .7em}
 .md-typeset a {font-weight: 600}
+.md-typeset a[href$=".png"] > img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: .36rem;
+  box-shadow: 0 .18rem .65rem #102f4510;
+  cursor: zoom-in;
+}
+.md-typeset a[href$=".png"]:focus-visible > img,
+.md-typeset a[href$=".png"]:hover > img {border-color: var(--teal)}
+.md-typeset :is(p,li,td) code {overflow-wrap:anywhere}
 .md-typeset a:hover {text-decoration:underline;text-underline-offset: .17em}
 .md-typeset table:not([class]) th {background:#edf5f5}
 .md-typeset table:not([class]) {font-size: .74rem}
