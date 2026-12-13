@@ -1,5 +1,5 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 ---
 
 # 4. From evidence to a plan
@@ -14,7 +14,7 @@ Hold the patrol world and observations constant. Change only the separation requ
 using System;
 using System.Linq;
 using CoherenceFramework.CoMeta;
-using CogAgentLib;
+using CoAgentLib;
 using Usv.Patrol;
 using Usv.Patrol.Simulation;
 
@@ -48,7 +48,7 @@ To repeat the comparison visually, follow [Compare the USV patrol](../cometa-edi
 The application must evaluate its required checks. A task without a recorded check is unrestricted by the applicability filter. For a task **with** a check, DeCo requires `Applicable` at the exact decision time. Record the result before taking the snapshot used by DeCo.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 using CoherenceFramework.CoMeta;
 
 const string folder = "CaseStudies/Usv.Patrol/Models";
@@ -78,7 +78,7 @@ Here the goal is to explain a slowdown. The rule assigns a high priority while t
 ```csharp
 using System;
 using CoherenceFramework.CoMeta;
-using CogAgentLib;
+using CoAgentLib;
 
 const string modelDirectory = "CaseStudies/Usv.ExcoDeco/Models";
 var model = CoMetaModelDocument.Load($"{modelDirectory}/USV-DeCo.cometa");
@@ -119,7 +119,7 @@ The first call gives `1` and the second `0`. The caller supplies a belief to iso
 Suppose observation takes three seconds and must finish by second four. Continuing the patrol takes two seconds. Doing that first would leave only two seconds for observation. Try the timing overload with the two task IDs and their primary goals.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 using CoherenceFramework.CoMeta;
 
 var patrol = CoMetaModelDocument.Load("CaseStudies/Usv.Patrol/Models/Patrol-DeCo.cometa");

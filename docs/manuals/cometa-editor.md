@@ -14,7 +14,7 @@ Open a model, change one input and check the resulting decision. The [Programmer
 2. Inspect **Collect water sample**, then [compare the two thresholds](#compare-two-thresholds).
 3. Use **Save .cometa** to download your model before leaving the page.
 
-The hosted editor is a test version. Use built-in samples or non-sensitive test data. For private models, [run the editor locally](#run-from-powershell). A NuGet package for CoMeta Editor is planned for a future release.
+The hosted editor is a test version. Use built-in samples or non-sensitive test data. For private models, [run the editor locally](#run-from-powershell). With a local SDK ZIP, [install the separate editor tool](../installation.md#run-cometa-editor).
 
 | To try this | Start here |
 | --- | --- |

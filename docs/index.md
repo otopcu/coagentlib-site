@@ -80,5 +80,5 @@ A patrol agent can use a sensor match as a premise, check whether an observation
 
 <div class="ca-bottom" markdown="1">
 
-CoAgentLib uses C# and .NET 11. For private `.cometa` models, [run CoMeta Editor locally](manuals/cometa-editor.md#run-from-powershell). A NuGet package for the editor is planned for a future release. [Support](support.md) · [Disclaimer](disclaimer.md)
+CoAgentLib supports .NET 10 and 11. [Browse the API reference](api/index.md). [Explore the local SDK and editor](installation.md) for private models and offline examples. Public NuGet distribution is pending. [Support](support.md) · [Disclaimer](disclaimer.md)
 </div>

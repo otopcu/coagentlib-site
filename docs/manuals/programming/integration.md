@@ -1,5 +1,5 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 ---
 
 # 7. Application integration
@@ -26,7 +26,7 @@ The importer reads a small XML subset. For the bundled order in `Samples/UsvAgen
 The importer creates a goal, a special unit with zero activation and a goal-excitation link per task. Supply a priority and an executable action in the application. The following program adds both, writes an XMI network, reopens it and compares the sampling action's decision. Use the default order for the round trip. The program expects a single task.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 using CoherenceFramework.CbmlAgent;
 using CoherenceFramework.CoMeta;
 
@@ -95,7 +95,7 @@ Use latitude followed by longitude in degrees. Preserve the UTM zone and hemisph
 
 ```csharp
 using System;
-using CogAgentLib;
+using CoAgentLib;
 
 internal static class Program
 {
@@ -108,7 +108,7 @@ internal static class Program
         utm.ToUTM(latitude, longitude);
         Console.WriteLine($"UTM zone {utm.Zone}: {utm.X:F2} m E, {utm.Y:F2} m N");
 
-        utm.ToLatLon(utm.X, utm.Y, (int)utm.Zone, GeoUTMConverter.Hemisphere.Northern);
+        utm.ToLatLon(utm.X, utm.Y, (int)utm.Zone, utm.Hemi);
         Console.WriteLine($"Position: {utm.Latitude:F5}, {utm.Longitude:F5}");
 
         double destinationLatitude = 39.93340;
@@ -128,7 +128,7 @@ Expect zone 36, a position close to the input, initial bearing `18.7°` and dist
 This small console test exercises the command and notification API without opening a window. The simulated operation reports its effect through the delegate. In a real monitor pass a function that runs the mission and checks the environment.
 
 ```csharp
-using CogAgentLib.Helpers;
+using CoAgentLib.Helpers;
 
 using var vm = new MonitorViewModel(() => true);
 vm.PropertyChanged += (_, change) => Console.WriteLine($"{change.PropertyName} = {vm.Status}");
@@ -196,7 +196,7 @@ For an HLA application add `src/HlaAgent/HlaAgent.csproj` and its Fora dependenc
 
 | Symptom | First check |
 | --- | --- |
-| Cannot resolve `CogAgentLib` | Check project references, target framework and namespace spelling. |
+| Cannot resolve `CoAgentLib` | Check project references, target framework and namespace spelling. |
 | Cannot load the solver | Verify the `CoLib.dll` reference in the DeCo project and its presence in the application output. |
 | Model file missing | Run from the source root. Verify the case of each path segment on case-sensitive systems. |
 | No selection | Compare [available actions, effective priorities and thresholds](deliberation.md#debug-a-surprising-choice). |

@@ -35,8 +35,12 @@ markdown_extensions:
       check_paths: true
   - toc:
       permalink: true
+# Type pages are reached from the index of their library.
+not_in_nav: |
+  /api/*/*.md
 nav:
   - Home: index.md
+  - Installation: installation.md
   - Manuals:
     - Overview: manuals/index.md
     - "1. Your first agent": manuals/coagentlib.md
@@ -47,6 +51,22 @@ nav:
     - "6. Feedback and learning": manuals/programming/feedback.md
     - "7. Application integration": manuals/programming/integration.md
     - CoMeta Editor: manuals/cometa-editor.md
+  - API reference:
+    - Overview: api/index.md
+    - Runtime: api/CoAgentLib/index.md
+    - Agent: api/Agent/index.md
+    - Cognition: api/CoMeta.Capabilities/index.md
+    - CoMeta Models: api/CoMeta.Models/index.md
+    - Solver: api/CoAgentLib.Solver/index.md
+    - AnCo: api/AncoAgent/index.md
+    - CoCo: api/CocoAgent/index.md
+    - DdCo: api/DdcoAgent/index.md
+    - DeCo: api/DecoAgent/index.md
+    - EmCo: api/EmcoAgent/index.md
+    - ExCo: api/ExcoAgent/index.md
+    - PeCo: api/PecoAgent/index.md
+    - HLA: api/HlaAgent/index.md
+    - CBML: api/CbmlAgent/index.md
   - Water sampling: examples/water-sampling.md
   - Support: support.md
   - Disclaimer: disclaimer.md

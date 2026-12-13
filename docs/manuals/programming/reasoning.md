@@ -1,5 +1,5 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 ---
 
 # 3. Seven coherence types
@@ -21,7 +21,7 @@ Modified: 2026-12-13
 Use three independent networks to see the evidence each consumes. The camera has two close candidates. In the second network, a flow measurement helps distinguish two possible causes of a slowdown. In the third, a sensor-health check and a range check jointly support a distance reading.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 using CoherenceFramework.CoMeta;
 
 var camera = CoMetaModelDocument.Load(
@@ -80,7 +80,7 @@ Expect two mappings and one proposal. A transfer can introduce a candidate that 
 In the patrol scenario the vessel is due to continue its patrol. It also needs to clarify possible distress. Hold the available actions, observations and ordinary goal rules fixed. Only the appraisal changes between the two evaluations.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 using CoherenceFramework.CoMeta;
 
 var appraisal = CoMetaModelDocument.Load("Docs/Samples/EmCo/EmCo-PatrolAppraisal.cometa");

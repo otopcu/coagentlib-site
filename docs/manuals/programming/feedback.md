@@ -1,5 +1,5 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 ---
 
 # 6. Feedback and learning
@@ -11,7 +11,7 @@ Modified: 2026-12-13
 For a simulated pump, expect a level of 10 within a tolerance of 0.5 at the end of a three-second observation window. The first reading predates the effect. The next two are in the window. The final reading arrives too late.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 
 TimeSpan S(int t) => TimeSpan.FromSeconds(t);
 var expected = new PlanExpectation("fill", S(1), S(3), 10, 0.5);
@@ -33,7 +33,7 @@ Expect `True`, `Failed b 8` and `Unknown`. Before the deadline the assessment is
 Suppose either a weather report or a station check costs one unit, and only station identity affects the decision. Pass a side-effect-free selector. The inquiry planner will invoke it repeatedly on hypothetical snapshots.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 
 var context = new WorldModel().CreateDecisionContext(TimeSpan.Zero);
 BinaryCheck[] checks =
@@ -64,7 +64,7 @@ Expect `stop` with agreement `0.50` and `verify-site` with `1.00`. The original 
 Record the prediction, features, model version and operation **before** the independent result arrives. This small example deliberately concentrates errors in turbid conditions.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 
 var log = new ExperienceMemory();
 for (int i = 0; i < 4; i++)
@@ -94,7 +94,7 @@ The initial count is zero. Two correct and two wrong predictions give `(2 + 1) /
 If support for a claim persists, the agent may be able to defer an additional check. Estimate continuation separately for each context and age, then monitor verified outcomes. In this example all eight new episodes end after the first window.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 
 var history = new PersistenceMemory();
 for (int i = 0; i < 8; i++)

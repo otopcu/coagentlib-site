@@ -5,6 +5,8 @@ description: Choose a CoAgentLib guide by task.
 
 # Manuals
 
+[Install CoAgentLib](../installation.md) to run the local examples. Use the [API reference](../api/index.md) to look up a class or method.
+
 Start with the [water-sampling example](../examples/water-sampling.md) to compare two decisions in your browser. It uses recorded results and needs no installation.
 
 ## Programmer’s Manual

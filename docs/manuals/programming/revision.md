@@ -1,5 +1,5 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 ---
 
 # 5. Runtime reconfiguration
@@ -15,7 +15,7 @@ The field **Registered plan ID (optional)** stores `ProposedPlan` on a DeCo acti
 *CoMeta can evaluate an action even if the application has no implementation. The runtime checks every binding before it installs a document.*
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 
 const string folder = "CaseStudies/Usv.Experiments/RuntimeChange";
 var vessel = new Survey();
@@ -77,7 +77,7 @@ The last load fails because the document is AnCo. Revision 3 stays installed. Th
 Use the same four observed facts throughout the next listing. Evidence of runoff can raise the importance of investigation. Sampling also requires proof that the station has been identified. The original proof requires a tag, which the vessel cannot read. A replacement deduction lets a shore fix and a marker jointly establish the station.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 using CoherenceFramework.CoMeta;
 
 const string folder = "CaseStudies/Usv.Experiments/ModelRevision";

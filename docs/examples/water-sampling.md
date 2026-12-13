@@ -6,6 +6,8 @@ description: Compare two recorded CoAgentLib decisions by changing only the DeCo
 
 # Should the vessel collect a sample?
 
+[Install the local SDK and editor](../installation.md) to work with your own models.
+
 A simulated uncrewed surface vessel has a goal of measuring water quality. Its model connects the action **Collect water sample** to that goal. Deliberative coherence (DeCo) gives the action an activation value. The application enables the sampling plan when the action is accepted.
 
 ## Change the threshold

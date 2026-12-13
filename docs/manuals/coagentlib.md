@@ -1,5 +1,5 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 ---
 
 # CoAgentLib Programmer’s Manual
@@ -24,7 +24,7 @@ dotnet add $lab reference CaseStudies/Usv.Patrol/Usv.Patrol.CaseStudy.csproj
 dotnet restore $lab
 ```
 
-If you only need the first two chapters, stop adding references after `CoAgent.csproj` and run the restore command. Use `CogAgentLib` for the agent API and `CoherenceFramework.CoMeta` for model types. The entry assembly is `CoAgentLib.dll`. Each **C# listing** in this manual is a complete, separate `Program.cs`. Replace the file in `artifacts/ManualLab` each time. Keep the console template's implicit usings enabled. Run from the source root so relative model paths resolve correctly.
+If you only need the first two chapters, stop adding references after `CoAgent.csproj` and run the restore command. Use `CoAgentLib` for the agent API and `CoherenceFramework.CoMeta` for model types. The entry assembly is `CoAgentLib.dll`. Each **C# listing** in this manual is a complete, separate `Program.cs`. Replace the file in `artifacts/ManualLab` each time. Keep the console template's implicit usings enabled. Run from the source root so relative model paths resolve correctly.
 
 ```powershell
 dotnet run --project artifacts/ManualLab/ManualLab.csproj -c Release
@@ -43,7 +43,7 @@ Open **WaterSampling** in CoMeta. The goal is to measure water quality. The acti
 This program reads the same document, validates its binding and tries both thresholds in memory. Each trial uses an empty bottle. The application chooses how to interpret the plan's Boolean result.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 using CoherenceFramework.CoMeta;
 using System.Globalization;
 

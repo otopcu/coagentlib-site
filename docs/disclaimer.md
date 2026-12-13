@@ -1,5 +1,5 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 description: Scope of the CoAgentLib examples, documentation and support.
 ---
 
@@ -15,7 +15,7 @@ The water-sampling example records a simulated event. It neither controls a real
 
 These materials are provided as is, without a warranty of accuracy, fitness for a particular purpose or ongoing compatibility. Validate any model and application independently before relying on their outputs. The demonstrations provide no evidence of suitability for operational or safety-critical use.
 
-The public documentation repository contains the website. Access to the site does not grant rights to separate software, models or third-party components. Consult the terms accompanying each distribution.
+The public documentation repository contains the website. Access to the site does not grant rights to separate software, models or third-party components. Original code in CoAgentLib, CoLib and CoMeta Editor uses [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0). Consult the license and third-party notices in each [package](installation.md).
 
 ## Editorial assistance and feedback
 

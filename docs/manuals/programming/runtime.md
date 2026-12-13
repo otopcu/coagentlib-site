@@ -1,5 +1,5 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 ---
 
 # 2. The agent cycle
@@ -11,7 +11,7 @@ Modified: 2026-12-13
 A vessel needs two seconds to sample. It receives a request to take a second sample while its bottle is still filling. Use `Step` to advance the executive. Keep the start time in the agent so repeated ticks never restart the sampler.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 
 var vessel = new Vessel();
 vessel.Run(new Station());
@@ -78,7 +78,7 @@ Expect two starts, at seconds **0** and **2**, and two completions, at **2** and
 A percept has a unique reading ID. An observation is an interpreted claim keyed by proposition ID. A belief is a judgment that can depend on one or more observations. Capture a `DecisionContext` to keep a consistent view of observations, beliefs and applicability for one decision.
 
 ```csharp
-using CogAgentLib;
+using CoAgentLib;
 
 var memory = new WorldModel();
 var t = TimeSpan.Zero;
