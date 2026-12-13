@@ -15,7 +15,8 @@ hide:
 <div class="ca-intro"><p>Try the water-sampling model in CoMeta, then follow its decision into a .NET agent. The two thresholds on this page compare recorded runs.</p></div>
 <div class="ca-actions">
 <p><a href="https://cometa-editor.onrender.com/" class="ca-button" target="_blank" rel="noopener noreferrer">Try CoMeta Editor <span class="ca-test">Test version</span></a>
-<a href="manuals/" class="ca-text">Read the manuals</a></p>
+<a href="manuals/" class="ca-text">Read the manuals</a>
+<a href="https://github.com/sponsors/otopcu" class="ca-sponsor" target="_blank" rel="noopener noreferrer" title="Support CoAgentLib on GitHub Sponsors" aria-label="Sponsor CoAgentLib on GitHub"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.27 2 8.5 2 5.41 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.08C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.41 22 8.5c0 3.77-3.4 6.86-8.55 11.53L12 21.35z"/></svg>Sponsor</a></p>
 </div>
 </div>
 
