@@ -10,7 +10,7 @@ hide:
 <div class="ca-hero">
 <div class="ca-copy">
 <div class="ca-kicker">Cognitive agents &nbsp; / &nbsp; .NET</div>
-<h1>CoAgentLib</h1>
+<h1><img src="assets/coagentlib.svg" width="726" height="128" alt="CoAgentLib"></h1>
 <p>Model how an agent interprets evidence and chooses a plan.</p>
 <div class="ca-intro"><p>Build a decision model in CoMeta, then use it in a .NET agent. Try the two thresholds to see why a survey vessel collects a sample in only one of the recorded runs.</p></div>
 <div class="ca-actions">
