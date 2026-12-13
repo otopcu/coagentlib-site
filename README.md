@@ -1,5 +1,5 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 ---
 
 # CoAgentLib
@@ -8,7 +8,9 @@ Modified: 2026-12-13
 
 CoAgentLib is a .NET library for building coherence-driven cognitive agents. CoMeta lets you model and inspect their judgments. Start with a [simulated water-sampling decision](https://otopcu.github.io/coagentlib-site/examples/water-sampling/). Change one threshold to see why the same action runs in one case and stays disabled in another.
 
-This repository hosts the documentation site. The editor, agent runtime, software packages and example binaries are distributed separately from these pages.
+[Try CoMeta Editor online (test version)](https://cometa-editor.onrender.com/). Select **Samples → WaterSampling** and click **Run DeCo**. Use sample data only. See the [editor guide](docs/manuals/cometa-editor.md) for local setup. A NuGet package for the editor is planned for a future release.
+
+This repository hosts the documentation site. The editor and agent runtime run separately.
 
 ## Preview the documentation
 

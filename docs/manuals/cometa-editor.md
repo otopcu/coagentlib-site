@@ -1,10 +1,20 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 ---
 
 # CoMeta Editor User Guide
 
-Open a model, change one input and check the resulting decision. The [Programmer’s Manual](coagentlib.md) shows how the same document runs in .NET. The editor runs locally. Select any screenshot to view it at full size. The screenshots show the built-in samples, so you can also follow the results without starting the application.
+Open a model, change one input and check the resulting decision. The [Programmer’s Manual](coagentlib.md) shows how the same document runs in .NET. Select any screenshot to view it at full size.
+
+## Try the online test version
+
+[Try CoMeta Editor](https://cometa-editor.onrender.com/){.ca-button target="_blank" rel="noopener noreferrer"}
+
+1. Choose **Samples → WaterSampling** and select **Run DeCo**.
+2. Inspect **Collect water sample**, then [compare the two thresholds](#compare-two-thresholds).
+3. Use **Save .cometa** to download your model before leaving the page.
+
+The hosted editor is a test version. Use built-in samples or non-sensitive test data. For private models, [run the editor locally](#run-from-powershell). A NuGet package for CoMeta Editor is planned for a future release.
 
 | To try this | Start here |
 | --- | --- |
@@ -14,9 +24,9 @@ Open a model, change one input and check the resulting decision. The [Programmer
 | Connect the models | [Decision context](#inspect-the-coupled-usv-models) · [Change a mission](#change-a-running-usv-mission) · [Revise two models](#edit-two-reasoning-models-during-a-mission) |
 | Prepare a figure or a local copy | [Export](#export-a-diagram-for-publication) · [Local deployment](#publish-for-local-use) |
 
-CoMeta Editor runs as a local ASP.NET Core application and opens in a browser. It listens at [http://127.0.0.1:5178](http://127.0.0.1:5178) while the application runs. Use the .NET 11 SDK and a CoherenceFramework source checkout for the commands in this guide. If you already have the running editor, go straight to [the first model](#open-the-model).
-
 ## Run from PowerShell
+
+For a local installation, use the .NET 11 SDK and a CoherenceFramework source checkout. The ASP.NET Core application opens in a browser at [http://127.0.0.1:5178](http://127.0.0.1:5178). If you have the test version open, skip to [the first model](#open-the-model).
 
 From the solution root, run the editor project. Press **Ctrl+C** in the terminal to stop it.
 

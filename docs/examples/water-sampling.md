@@ -1,5 +1,5 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 title: Water sampling
 description: Compare two recorded CoAgentLib decisions by changing only the DeCo acceptance threshold.
 ---
@@ -29,7 +29,7 @@ The exit codes belong to this example application. Code `1` indicates a valid de
 
 ## Follow the decision
 
-1. [Inspect the network in CoMeta](../manuals/cometa-editor.md) to see how sampling supports the goal.
+1. Open the [CoMeta Editor test version](https://cometa-editor.onrender.com/){target="_blank" rel="noopener noreferrer"}. Choose **Samples → WaterSampling** and select **Run DeCo**. Follow the [illustrated steps](../manuals/cometa-editor.md#compare-two-thresholds) to change the threshold and run the model again.
 2. [Trace the decision in .NET](../manuals/coagentlib.md) to see where the plan is enabled.
 3. Look for the sample record in the simulated environment. Acceptance alone cannot tell you whether an effect occurred.
 

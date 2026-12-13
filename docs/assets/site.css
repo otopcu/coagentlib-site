@@ -53,6 +53,7 @@
 .md-typeset .ca-actions a {font-size:.8rem;line-height:1.4}
 .md-typeset a.ca-button {display:inline-block;padding:.74rem 1.05rem;border-radius:.46rem;background:var(--teal);color:white}
 .md-typeset a.ca-button:hover {background:#0d384a;text-decoration:none}
+.ca-button .ca-test {display:inline-block;margin-left:.35rem;padding:.1rem .35rem;background:#d8f7ef;color:#103647;border-radius:.22rem;font-size:.65rem;font-weight:700;vertical-align:middle}
 .md-typeset a.ca-text {color:var(--ink);text-decoration:underline;text-decoration-color:#afc4cb;text-underline-offset:.25em}
 /* Two recorded decisions, selectable without JavaScript */
 .ca-demo {width:100%;max-width:28rem;margin:1.3rem auto 1.8rem;border-radius:.85rem;border:1px solid #d1e0e5;background:white;box-shadow:0 10px 31px #0d354411,0 2px 5px #0d354409;overflow:hidden}

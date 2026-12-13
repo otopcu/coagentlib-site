@@ -1,5 +1,5 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 title: CoAgentLib
 description: Model how a cognitive agent interprets evidence, chooses a plan and reacts to a change in its model.
 hide:
@@ -12,9 +12,9 @@ hide:
 <div class="ca-kicker">Cognitive agents &nbsp; / &nbsp; .NET</div>
 <h1><img src="assets/coagentlib.svg" width="726" height="128" alt="CoAgentLib"></h1>
 <p>Model how an agent interprets evidence and chooses a plan.</p>
-<div class="ca-intro"><p>Build a decision model in CoMeta, then use it in a .NET agent. Try the two thresholds to see why a survey vessel collects a sample in only one of the recorded runs.</p></div>
+<div class="ca-intro"><p>Try the water-sampling model in CoMeta, then follow its decision into a .NET agent. The two thresholds on this page compare recorded runs.</p></div>
 <div class="ca-actions">
-<p><a href="examples/water-sampling/" class="ca-button">Explore the example →</a>
+<p><a href="https://cometa-editor.onrender.com/" class="ca-button" target="_blank" rel="noopener noreferrer">Try CoMeta Editor <span class="ca-test">Test version</span></a>
 <a href="manuals/" class="ca-text">Read the manuals</a></p>
 </div>
 </div>
@@ -34,9 +34,9 @@ hide:
 
 ### Draw the network
 
-Represent a priority, a goal and an action. See how they connect in CoMeta.
+In the test editor, choose **Samples → WaterSampling** and select **Run DeCo**. Use sample data only.
 
-[Model in CoMeta →](manuals/cometa-editor.md)
+[Follow the editor guide →](manuals/cometa-editor.md)
 </div>
 
 <div markdown="1">
@@ -79,5 +79,5 @@ A patrol agent can use a sensor match as a premise, check whether an observation
 
 <div class="ca-bottom" markdown="1">
 
-CoAgentLib uses C# and .NET 11. CoMeta is a local, browser-based editor for `.cometa` models. This site contains the documentation and a simulation example. [Support](support.md) · [Disclaimer](disclaimer.md)
+CoAgentLib uses C# and .NET 11. For private `.cometa` models, [run CoMeta Editor locally](manuals/cometa-editor.md#run-from-powershell). A NuGet package for the editor is planned for a future release. [Support](support.md) · [Disclaimer](disclaimer.md)
 </div>

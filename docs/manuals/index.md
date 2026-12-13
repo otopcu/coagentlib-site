@@ -1,5 +1,5 @@
 ---
-Modified: 2026-12-13
+Modified: 2026-12-14
 description: Choose a CoAgentLib guide by task.
 ---
 
@@ -25,4 +25,4 @@ Start with a single working agent. Each chapter includes complete C# programs, t
 
 [Follow the illustrated guide](cometa-editor.md) to build a model, edit the diagram, save a document and compare plans. Start with [water sampling](cometa-editor.md#author-a-usv-water-sampling-model), trace a [camera ambiguity](cometa-editor.md#compare-the-usv-patrol-with-edited-peco-thresholds) or [revise the models during a mission](cometa-editor.md#change-a-running-usv-mission).
 
-The site hosts the guides, screenshots and recorded example. You can read the comparisons without installing software. The editor and .NET applications run locally. [Support](../support.md) · [Disclaimer](../disclaimer.md)
+[Try CoMeta Editor online (test version)](https://cometa-editor.onrender.com/){target="_blank" rel="noopener noreferrer"} with a built-in sample. For private models, [run the editor locally](cometa-editor.md#run-from-powershell). [Support](../support.md) · [Disclaimer](../disclaimer.md)
