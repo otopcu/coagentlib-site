@@ -18,10 +18,16 @@ public enum PeCoAssociationStatus
 
 `NoMatch` 0
 
+No candidate is acceptable\.
+
 <a name='CoAgentLib.PeCoAssociationStatus.Ambiguous'></a>
 
 `Ambiguous` 1
 
+The best candidate does not lead the runner\-up by the required margin\.
+
 <a name='CoAgentLib.PeCoAssociationStatus.Matched'></a>
 
 `Matched` 2
+
+One candidate is the unique match\.

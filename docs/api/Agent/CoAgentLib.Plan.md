@@ -6,6 +6,8 @@ Modified: 2026-12-14
 
 # Plan Class
 
+Placeholder type for a plan\. It defines no members\.
+
 ```csharp
 public class Plan
 ```

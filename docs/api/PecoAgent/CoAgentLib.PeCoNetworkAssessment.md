@@ -34,15 +34,21 @@ public PeCoNetworkAssessment(CoAgentLib.PeCoAssociation Association, System.Coll
 
 `Association` [PeCoAssociation](CoAgentLib.PeCoAssociation.md 'CoAgentLib\.PeCoAssociation')
 
+The association result\.
+
 <a name='CoAgentLib.PeCoNetworkAssessment.PeCoNetworkAssessment(CoAgentLib.PeCoAssociation,System.Collections.Generic.IReadOnlyList_CoherenceFramework.CoMeta.IUnit_).CandidateUnits'></a>
 
 `CandidateUnits` [System\.Collections\.Generic\.IReadOnlyList&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1 'System\.Collections\.Generic\.IReadOnlyList\`1')[IUnit](../CoMeta.Models/CoherenceFramework.CoMeta.IUnit.md 'CoherenceFramework\.CoMeta\.IUnit')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1 'System\.Collections\.Generic\.IReadOnlyList\`1')
+
+The candidate units, indexed by candidate index\.
 
 ## Properties
 
 <a name='CoAgentLib.PeCoNetworkAssessment.Association'></a>
 
 ### PeCoNetworkAssessment\.Association Property
+
+The association result\.
 
 ```csharp
 public CoAgentLib.PeCoAssociation Association { get; init; }
@@ -55,6 +61,8 @@ public CoAgentLib.PeCoAssociation Association { get; init; }
 <a name='CoAgentLib.PeCoNetworkAssessment.CandidateUnits'></a>
 
 ### PeCoNetworkAssessment\.CandidateUnits Property
+
+The candidate units, indexed by candidate index\.
 
 ```csharp
 public System.Collections.Generic.IReadOnlyList<CoherenceFramework.CoMeta.IUnit> CandidateUnits { get; init; }

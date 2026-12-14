@@ -18,6 +18,10 @@ public enum DecisionFactSource
 
 `Observation` 0
 
+Reads an observation\.
+
 <a name='CoAgentLib.DecisionFactSource.Belief'></a>
 
 `Belief` 1
+
+Reads a belief\.

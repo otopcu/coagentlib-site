@@ -34,23 +34,33 @@ public PeCoCandidateAssessment(int CandidateIndex, double PositionDifference, do
 
 `CandidateIndex` [System\.Int32](https://learn.microsoft.com/en-us/dotnet/api/system.int32 'System\.Int32')
 
+The zero\-based index of the candidate in the input\.
+
 <a name='CoAgentLib.PeCoCandidateAssessment.PeCoCandidateAssessment(int,double,double,System.Nullable_double_).PositionDifference'></a>
 
 `PositionDifference` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+The distance between the reference and candidate positions\.
 
 <a name='CoAgentLib.PeCoCandidateAssessment.PeCoCandidateAssessment(int,double,double,System.Nullable_double_).VelocityDifference'></a>
 
 `VelocityDifference` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
 
+The magnitude of the difference between the velocity vectors\.
+
 <a name='CoAgentLib.PeCoCandidateAssessment.PeCoCandidateAssessment(int,double,double,System.Nullable_double_).Activation'></a>
 
 `Activation` [System\.Nullable&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.nullable-1 'System\.Nullable\`1')[System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.nullable-1 'System\.Nullable\`1')
+
+The candidate activation, or null if the candidate is outside the cue bounds\.
 
 ## Properties
 
 <a name='CoAgentLib.PeCoCandidateAssessment.Activation'></a>
 
 ### PeCoCandidateAssessment\.Activation Property
+
+The candidate activation, or null if the candidate is outside the cue bounds\.
 
 ```csharp
 public System.Nullable<double> Activation { get; init; }
@@ -64,6 +74,8 @@ public System.Nullable<double> Activation { get; init; }
 
 ### PeCoCandidateAssessment\.CandidateIndex Property
 
+The zero\-based index of the candidate in the input\.
+
 ```csharp
 public int CandidateIndex { get; init; }
 ```
@@ -76,6 +88,8 @@ public int CandidateIndex { get; init; }
 
 ### PeCoCandidateAssessment\.PositionDifference Property
 
+The distance between the reference and candidate positions\.
+
 ```csharp
 public double PositionDifference { get; init; }
 ```
@@ -87,6 +101,8 @@ public double PositionDifference { get; init; }
 <a name='CoAgentLib.PeCoCandidateAssessment.VelocityDifference'></a>
 
 ### PeCoCandidateAssessment\.VelocityDifference Property
+
+The magnitude of the difference between the velocity vectors\.
 
 ```csharp
 public double VelocityDifference { get; init; }

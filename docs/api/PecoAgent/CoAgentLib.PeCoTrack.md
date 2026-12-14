@@ -32,15 +32,21 @@ public PeCoTrack(CoAgentLib.PeCoVector Position, CoAgentLib.PeCoVector Velocity)
 
 `Position` [PeCoVector](CoAgentLib.PeCoVector.md 'CoAgentLib\.PeCoVector')
 
+The contact position\.
+
 <a name='CoAgentLib.PeCoTrack.PeCoTrack(CoAgentLib.PeCoVector,CoAgentLib.PeCoVector).Velocity'></a>
 
 `Velocity` [PeCoVector](CoAgentLib.PeCoVector.md 'CoAgentLib\.PeCoVector')
+
+The contact velocity\.
 
 ## Properties
 
 <a name='CoAgentLib.PeCoTrack.Position'></a>
 
 ### PeCoTrack\.Position Property
+
+The contact position\.
 
 ```csharp
 public CoAgentLib.PeCoVector Position { get; init; }
@@ -53,6 +59,8 @@ public CoAgentLib.PeCoVector Position { get; init; }
 <a name='CoAgentLib.PeCoTrack.Velocity'></a>
 
 ### PeCoTrack\.Velocity Property
+
+The contact velocity\.
 
 ```csharp
 public CoAgentLib.PeCoVector Velocity { get; init; }

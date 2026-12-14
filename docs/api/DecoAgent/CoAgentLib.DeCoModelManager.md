@@ -6,6 +6,8 @@ Modified: 2026-12-14
 
 # DeCoModelManager Class
 
+Loads and saves CoMeta networks\.
+
 ```csharp
 public static class DeCoModelManager
 ```

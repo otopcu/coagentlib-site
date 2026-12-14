@@ -16,7 +16,7 @@ CoMeta network models and serialization support for CoAgentLib.
 
 | Classes | |
 | :--- | :--- |
-| [CoMetaModelDocument](CoherenceFramework.CoMeta.CoMetaModelDocument.md 'CoherenceFramework\.CoMeta\.CoMetaModelDocument') | |
+| [CoMetaModelDocument](CoherenceFramework.CoMeta.CoMetaModelDocument.md 'CoherenceFramework\.CoMeta\.CoMetaModelDocument') | Reads the semantic network from \.cometa documents\. |
 | [LegacyModelImporter](CoherenceFramework.CoMeta.LegacyModelImporter.md 'CoherenceFramework\.CoMeta\.LegacyModelImporter') | Imports a legacy model into the NMF metamodel without writing to the source files\. |
 | [Link](CoherenceFramework.CoMeta.Link.md 'CoherenceFramework\.CoMeta\.Link') | The default implementation of the Link class |
 | [Link\.LinkDegreeProxy](CoherenceFramework.CoMeta.Link.LinkDegreeProxy.md 'CoherenceFramework\.CoMeta\.Link\.LinkDegreeProxy') | Represents a proxy to represent an incremental access to the degree property |
@@ -76,6 +76,6 @@ CoMeta network models and serialization support for CoAgentLib.
 
 | Enums | |
 | :--- | :--- |
-| [LinkKind](CoherenceFramework.CoMeta.LinkKind.md 'CoherenceFramework\.CoMeta\.LinkKind') | |
-| [NetworkKind](CoherenceFramework.CoMeta.NetworkKind.md 'CoherenceFramework\.CoMeta\.NetworkKind') | |
-| [UnitKind](CoherenceFramework.CoMeta.UnitKind.md 'CoherenceFramework\.CoMeta\.UnitKind') | |
+| [LinkKind](CoherenceFramework.CoMeta.LinkKind.md 'CoherenceFramework\.CoMeta\.LinkKind') | Identifies the relationship that a link represents\. |
+| [NetworkKind](CoherenceFramework.CoMeta.NetworkKind.md 'CoherenceFramework\.CoMeta\.NetworkKind') | Identifies the coherence type of a network\. |
+| [UnitKind](CoherenceFramework.CoMeta.UnitKind.md 'CoherenceFramework\.CoMeta\.UnitKind') | Identifies the role of a unit in a network\. |

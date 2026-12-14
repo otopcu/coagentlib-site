@@ -34,15 +34,21 @@ public TaskPreconditionRule(string TaskId, System.Collections.Immutable.Immutabl
 
 `TaskId` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
+The identifier of the task\.
+
 <a name='CoAgentLib.TaskPreconditionRule.TaskPreconditionRule(string,System.Collections.Immutable.ImmutableArray_string_).Requires'></a>
 
 `Requires` [System\.Collections\.Immutable\.ImmutableArray&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.immutable.immutablearray-1 'System\.Collections\.Immutable\.ImmutableArray\`1')[System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.immutable.immutablearray-1 'System\.Collections\.Immutable\.ImmutableArray\`1')
+
+The identifiers of the propositions that must hold\.
 
 ## Properties
 
 <a name='CoAgentLib.TaskPreconditionRule.Requires'></a>
 
 ### TaskPreconditionRule\.Requires Property
+
+The identifiers of the propositions that must hold\.
 
 ```csharp
 public System.Collections.Immutable.ImmutableArray<string> Requires { get; init; }
@@ -55,6 +61,8 @@ public System.Collections.Immutable.ImmutableArray<string> Requires { get; init;
 <a name='CoAgentLib.TaskPreconditionRule.TaskId'></a>
 
 ### TaskPreconditionRule\.TaskId Property
+
+The identifier of the task\.
 
 ```csharp
 public string TaskId { get; init; }

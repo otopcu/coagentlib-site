@@ -18,10 +18,16 @@ public enum DecisionFactValue
 
 `Unknown` 0
 
+The proposition has no recorded truth value\.
+
 <a name='CoAgentLib.DecisionFactValue.True'></a>
 
 `True` 1
 
+The proposition holds\.
+
 <a name='CoAgentLib.DecisionFactValue.False'></a>
 
 `False` 2
+
+The proposition does not hold\.

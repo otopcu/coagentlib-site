@@ -34,15 +34,21 @@ public TaskEffectConditionResult(CoAgentLib.DecisionCondition Condition, CoAgent
 
 `Condition` [DecisionCondition](CoAgentLib.DecisionCondition.md 'CoAgentLib\.DecisionCondition')
 
+The tested condition\.
+
 <a name='CoAgentLib.TaskEffectConditionResult.TaskEffectConditionResult(CoAgentLib.DecisionCondition,CoAgentLib.DecisionFactValue).Actual'></a>
 
 `Actual` [DecisionFactValue](CoAgentLib.DecisionFactValue.md 'CoAgentLib\.DecisionFactValue')
+
+The value found in the decision context\.
 
 ## Properties
 
 <a name='CoAgentLib.TaskEffectConditionResult.Actual'></a>
 
 ### TaskEffectConditionResult\.Actual Property
+
+The value found in the decision context\.
 
 ```csharp
 public CoAgentLib.DecisionFactValue Actual { get; init; }
@@ -55,6 +61,8 @@ public CoAgentLib.DecisionFactValue Actual { get; init; }
 <a name='CoAgentLib.TaskEffectConditionResult.Condition'></a>
 
 ### TaskEffectConditionResult\.Condition Property
+
+The tested condition\.
 
 ```csharp
 public CoAgentLib.DecisionCondition Condition { get; init; }

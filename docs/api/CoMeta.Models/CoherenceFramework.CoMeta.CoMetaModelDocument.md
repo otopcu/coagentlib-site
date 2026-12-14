@@ -6,6 +6,8 @@ Modified: 2026-12-14
 
 # CoMetaModelDocument Class
 
+Reads the semantic network from \.cometa documents\.
+
 ```csharp
 public static class CoMetaModelDocument
 ```
@@ -17,6 +19,8 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 <a name='CoherenceFramework.CoMeta.CoMetaModelDocument.ModelEntry'></a>
 
 ### CoMetaModelDocument\.ModelEntry Field
+
+The name of the archive entry that contains the network\.
 
 ```csharp
 public const string ModelEntry = "network.xmi";

@@ -37,19 +37,27 @@ public DecisionCondition(CoAgentLib.DecisionFactSource Source, string Propositio
 
 `Source` [DecisionFactSource](CoAgentLib.DecisionFactSource.md 'CoAgentLib\.DecisionFactSource')
 
+The type of record to read\.
+
 <a name='CoAgentLib.DecisionCondition.DecisionCondition(CoAgentLib.DecisionFactSource,string,CoAgentLib.DecisionFactValue).PropositionId'></a>
 
 `PropositionId` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
+The identifier of the proposition\.
+
 <a name='CoAgentLib.DecisionCondition.DecisionCondition(CoAgentLib.DecisionFactSource,string,CoAgentLib.DecisionFactValue).Is'></a>
 
 `Is` [DecisionFactValue](CoAgentLib.DecisionFactValue.md 'CoAgentLib\.DecisionFactValue')
+
+The value that satisfies the condition\.
 
 ## Properties
 
 <a name='CoAgentLib.DecisionCondition.Is'></a>
 
 ### DecisionCondition\.Is Property
+
+The value that satisfies the condition\.
 
 ```csharp
 public CoAgentLib.DecisionFactValue Is { get; init; }
@@ -63,6 +71,8 @@ public CoAgentLib.DecisionFactValue Is { get; init; }
 
 ### DecisionCondition\.PropositionId Property
 
+The identifier of the proposition\.
+
 ```csharp
 public string PropositionId { get; init; }
 ```
@@ -74,6 +84,8 @@ public string PropositionId { get; init; }
 <a name='CoAgentLib.DecisionCondition.Source'></a>
 
 ### DecisionCondition\.Source Property
+
+The type of record to read\.
 
 ```csharp
 public CoAgentLib.DecisionFactSource Source { get; init; }

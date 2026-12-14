@@ -20,6 +20,8 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 
 ### LegacyModelImporter\.Import\(string\) Method
 
+Imports a legacy model file\.
+
 ```csharp
 public static CoherenceFramework.CoMeta.Network Import(string path);
 ```
@@ -30,13 +32,18 @@ public static CoherenceFramework.CoMeta.Network Import(string path);
 
 `path` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
+The path of the legacy model file\.
+
 **Returns**
 
-[Network](CoherenceFramework.CoMeta.Network.md 'CoherenceFramework\.CoMeta\.Network')
+[Network](CoherenceFramework.CoMeta.Network.md 'CoherenceFramework\.CoMeta\.Network')<br>
+The imported network\.
 
 <a name='CoherenceFramework.CoMeta.LegacyModelImporter.Import(System.IO.Stream)'></a>
 
 ### LegacyModelImporter\.Import\(Stream\) Method
+
+Imports a legacy model from a stream\.
 
 ```csharp
 public static CoherenceFramework.CoMeta.Network Import(System.IO.Stream stream);
@@ -48,6 +55,9 @@ public static CoherenceFramework.CoMeta.Network Import(System.IO.Stream stream);
 
 `stream` [System\.IO\.Stream](https://learn.microsoft.com/en-us/dotnet/api/system.io.stream 'System\.IO\.Stream')
 
+The stream that contains the legacy model XML\.
+
 **Returns**
 
-[Network](CoherenceFramework.CoMeta.Network.md 'CoherenceFramework\.CoMeta\.Network')
+[Network](CoherenceFramework.CoMeta.Network.md 'CoherenceFramework\.CoMeta\.Network')<br>
+The imported network\.

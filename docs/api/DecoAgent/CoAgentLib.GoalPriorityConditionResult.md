@@ -34,15 +34,21 @@ public GoalPriorityConditionResult(CoAgentLib.GoalPriorityCondition Condition, C
 
 `Condition` [GoalPriorityCondition](CoAgentLib.GoalPriorityCondition.md 'CoAgentLib\.GoalPriorityCondition')
 
+The tested condition\.
+
 <a name='CoAgentLib.GoalPriorityConditionResult.GoalPriorityConditionResult(CoAgentLib.GoalPriorityCondition,CoAgentLib.DecisionFactValue).Actual'></a>
 
 `Actual` [DecisionFactValue](CoAgentLib.DecisionFactValue.md 'CoAgentLib\.DecisionFactValue')
+
+The value found in the decision context\.
 
 ## Properties
 
 <a name='CoAgentLib.GoalPriorityConditionResult.Actual'></a>
 
 ### GoalPriorityConditionResult\.Actual Property
+
+The value found in the decision context\.
 
 ```csharp
 public CoAgentLib.DecisionFactValue Actual { get; init; }
@@ -55,6 +61,8 @@ public CoAgentLib.DecisionFactValue Actual { get; init; }
 <a name='CoAgentLib.GoalPriorityConditionResult.Condition'></a>
 
 ### GoalPriorityConditionResult\.Condition Property
+
+The tested condition\.
 
 ```csharp
 public CoAgentLib.GoalPriorityCondition Condition { get; init; }

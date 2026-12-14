@@ -22,6 +22,8 @@ Implements [ICbmlAgent](CoherenceFramework.CbmlAgent.ICbmlAgent.md 'CoherenceFra
 
 ### CbmlAgent\.Cbml Property
 
+Gets the C\-BML Light import capability\.
+
 ```csharp
 public CoherenceFramework.CbmlAgent.CbmlCapability Cbml { get; }
 ```

@@ -21,6 +21,8 @@ Derived<br>
 
 ### ICbmlAgent\.Cbml Property
 
+Gets the C\-BML Light import capability\.
+
 ```csharp
 CoherenceFramework.CbmlAgent.CbmlCapability Cbml { get; }
 ```

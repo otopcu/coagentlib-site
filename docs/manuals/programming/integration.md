@@ -125,6 +125,8 @@ Expect zone 36, a position close to the input, initial bearing `18.7°` and dist
 
 ## Bind a plan to a command
 
+A WPF button queries `CanExecute` to decide whether it should be enabled. When calling `Execute` from code, check `CanExecute` yourself. The action runs even if the predicate would return false. Call `NotifyCanExecuteChanged()` after changing the state that the predicate reads.
+
 This small console test exercises the command and notification API without opening a window. The simulated operation reports its effect through the delegate. In a real monitor pass a function that runs the mission and checks the environment.
 
 ```csharp

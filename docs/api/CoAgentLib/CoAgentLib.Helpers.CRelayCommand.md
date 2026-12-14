@@ -6,11 +6,7 @@ Modified: 2026-12-14
 
 # CRelayCommand Class
 
-Acquire command whose sole purpose is to
-relay its functionality to other
-objects by invoking delegates\. The
-default return value for the CanExecute
-method is 'true'\.
+Connects a command source such as a button to an action and an optional availability check\.
 
 ```csharp
 public class CRelayCommand : System.Windows.Input.ICommand
@@ -26,7 +22,7 @@ Implements [System\.Windows\.Input\.ICommand](https://learn.microsoft.com/en-us/
 
 ### CRelayCommand\(Action&lt;object\>\) Constructor
 
-Creates a new command that can always execute\.
+Creates a command that is always enabled\.
 
 ```csharp
 public CRelayCommand(System.Action<object?> execute);
@@ -38,13 +34,18 @@ public CRelayCommand(System.Action<object?> execute);
 
 `execute` [System\.Action&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.action-1 'System\.Action\`1')[System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.action-1 'System\.Action\`1')
 
-The execution logic\.
+Receives the parameter supplied by the command source\.
+
+**Exceptions**
+
+[System\.ArgumentNullException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentnullexception 'System\.ArgumentNullException')<br>
+The action is null\.
 
 <a name='CoAgentLib.Helpers.CRelayCommand.CRelayCommand(System.Action_object_,System.Predicate_object_)'></a>
 
 ### CRelayCommand\(Action&lt;object\>, Predicate&lt;object\>\) Constructor
 
-Creates a new command\.
+Creates a command whose availability can depend on the parameter or view model state\.
 
 ```csharp
 public CRelayCommand(System.Action<object?> execute, System.Predicate<object?>? canExecute);
@@ -56,13 +57,18 @@ public CRelayCommand(System.Action<object?> execute, System.Predicate<object?>? 
 
 `execute` [System\.Action&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.action-1 'System\.Action\`1')[System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.action-1 'System\.Action\`1')
 
-The execution logic\.
+Receives the parameter supplied by the command source\.
 
 <a name='CoAgentLib.Helpers.CRelayCommand.CRelayCommand(System.Action_object_,System.Predicate_object_).canExecute'></a>
 
 `canExecute` [System\.Predicate&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.predicate-1 'System\.Predicate\`1')[System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.predicate-1 'System\.Predicate\`1')
 
-The execution status logic\.
+Determines availability\. A null predicate enables the command for every parameter\.
+
+**Exceptions**
+
+[System\.ArgumentNullException](https://learn.microsoft.com/en-us/dotnet/api/system.argumentnullexception 'System\.ArgumentNullException')<br>
+The action is null\.
 
 ## Methods
 
@@ -70,7 +76,7 @@ The execution status logic\.
 
 ### CRelayCommand\.CanExecute\(object\) Method
 
-Checks whether the command can execute\.
+Evaluates availability using the current state\.
 
 ```csharp
 public bool CanExecute(object? parameter);
@@ -82,7 +88,7 @@ public bool CanExecute(object? parameter);
 
 `parameter` [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object')
 
-The command parameter\.
+The proposed command argument, which may be null\.
 
 Implements [CanExecute\(object\)](https://learn.microsoft.com/en-us/dotnet/api/system.windows.input.icommand.canexecute#system-windows-input-icommand-canexecute(system-object) 'System\.Windows\.Input\.ICommand\.CanExecute\(System\.Object\)')
 
@@ -94,7 +100,7 @@ Implements [CanExecute\(object\)](https://learn.microsoft.com/en-us/dotnet/api/s
 
 ### CRelayCommand\.Execute\(object\) Method
 
-Runs the command\.
+Invokes the action directly\. Programmatic callers should check CanExecute first\.
 
 ```csharp
 public void Execute(object? parameter);
@@ -106,7 +112,7 @@ public void Execute(object? parameter);
 
 `parameter` [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object')
 
-The command parameter\.
+The argument to pass to the action, which may be null\.
 
 Implements [Execute\(object\)](https://learn.microsoft.com/en-us/dotnet/api/system.windows.input.icommand.execute#system-windows-input-icommand-execute(system-object) 'System\.Windows\.Input\.ICommand\.Execute\(System\.Object\)')
 
@@ -114,7 +120,7 @@ Implements [Execute\(object\)](https://learn.microsoft.com/en-us/dotnet/api/syst
 
 ### CRelayCommand\.NotifyCanExecuteChanged\(\) Method
 
-Asks command sources to re\-evaluate whether the command can execute\.
+Notifies subscribers synchronously on the calling thread after a state change\.
 
 ```csharp
 public void NotifyCanExecuteChanged();
@@ -126,7 +132,7 @@ public void NotifyCanExecuteChanged();
 
 ### CRelayCommand\.CanExecuteChanged Event
 
-Raised when the result of CanExecute may have changed\.
+Signals that command sources should query availability again\.
 
 ```csharp
 public event EventHandler? CanExecuteChanged;

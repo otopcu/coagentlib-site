@@ -32,15 +32,21 @@ public PeCoVector(double X, double Y);
 
 `X` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
 
+The first coordinate\.
+
 <a name='CoAgentLib.PeCoVector.PeCoVector(double,double).Y'></a>
 
 `Y` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
+
+The second coordinate\.
 
 ## Properties
 
 <a name='CoAgentLib.PeCoVector.X'></a>
 
 ### PeCoVector\.X Property
+
+The first coordinate\.
 
 ```csharp
 public double X { get; init; }
@@ -53,6 +59,8 @@ public double X { get; init; }
 <a name='CoAgentLib.PeCoVector.Y'></a>
 
 ### PeCoVector\.Y Property
+
+The second coordinate\.
 
 ```csharp
 public double Y { get; init; }

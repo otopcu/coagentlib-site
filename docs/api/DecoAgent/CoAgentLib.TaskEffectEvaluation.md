@@ -34,19 +34,27 @@ public TaskEffectEvaluation(CoAgentLib.TaskEffectCase Effect, bool Matched, Syst
 
 `Effect` [TaskEffectCase](CoAgentLib.TaskEffectCase.md 'CoAgentLib\.TaskEffectCase')
 
+The evaluated effect case\.
+
 <a name='CoAgentLib.TaskEffectEvaluation.TaskEffectEvaluation(CoAgentLib.TaskEffectCase,bool,System.Collections.Immutable.ImmutableArray_CoAgentLib.TaskEffectConditionResult_).Matched'></a>
 
 `Matched` [System\.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System\.Boolean')
 
+Whether all conditions matched\.
+
 <a name='CoAgentLib.TaskEffectEvaluation.TaskEffectEvaluation(CoAgentLib.TaskEffectCase,bool,System.Collections.Immutable.ImmutableArray_CoAgentLib.TaskEffectConditionResult_).Conditions'></a>
 
 `Conditions` [System\.Collections\.Immutable\.ImmutableArray&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.immutable.immutablearray-1 'System\.Collections\.Immutable\.ImmutableArray\`1')[TaskEffectConditionResult](CoAgentLib.TaskEffectConditionResult.md 'CoAgentLib\.TaskEffectConditionResult')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.immutable.immutablearray-1 'System\.Collections\.Immutable\.ImmutableArray\`1')
+
+The result of each condition\.
 
 ## Properties
 
 <a name='CoAgentLib.TaskEffectEvaluation.Conditions'></a>
 
 ### TaskEffectEvaluation\.Conditions Property
+
+The result of each condition\.
 
 ```csharp
 public System.Collections.Immutable.ImmutableArray<CoAgentLib.TaskEffectConditionResult> Conditions { get; init; }
@@ -60,6 +68,8 @@ public System.Collections.Immutable.ImmutableArray<CoAgentLib.TaskEffectConditio
 
 ### TaskEffectEvaluation\.Effect Property
 
+The evaluated effect case\.
+
 ```csharp
 public CoAgentLib.TaskEffectCase Effect { get; init; }
 ```
@@ -71,6 +81,8 @@ public CoAgentLib.TaskEffectCase Effect { get; init; }
 <a name='CoAgentLib.TaskEffectEvaluation.Matched'></a>
 
 ### TaskEffectEvaluation\.Matched Property
+
+Whether all conditions matched\.
 
 ```csharp
 public bool Matched { get; init; }

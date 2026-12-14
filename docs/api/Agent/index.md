@@ -22,7 +22,7 @@ Base agent, plan contracts, and World Model for CoAgentLib.
 | [Envi](CoAgentLib.Envi.md 'CoAgentLib\.Envi') | Represents the application\-defined external environment in which an agent operates\. |
 | [Observation](CoAgentLib.Observation.md 'CoAgentLib\.Observation') | Records a proposition and the value supported by percepts or another observation source\. |
 | [Percept](CoAgentLib.Percept.md 'CoAgentLib\.Percept') | Represents an interpreted or fused set of sensor readings\. |
-| [Plan](CoAgentLib.Plan.md 'CoAgentLib\.Plan') | |
+| [Plan](CoAgentLib.Plan.md 'CoAgentLib\.Plan') | Placeholder type for a plan\. It defines no members\. |
 | [PlanApplicability](CoAgentLib.PlanApplicability.md 'CoAgentLib\.PlanApplicability') | Records applicable, failed, or unresolved preconditions and their grounds\. |
 | [Proposition](CoAgentLib.Proposition.md 'CoAgentLib\.Proposition') | Represents a claim about the world that the agent can observe or assess\. |
 | [PropositionAssessment](CoAgentLib.PropositionAssessment.md 'CoAgentLib\.PropositionAssessment') | Records a model's assessment of a proposition at a decision time\. |
@@ -47,4 +47,4 @@ Base agent, plan contracts, and World Model for CoAgentLib.
 
 | Classes | |
 | :--- | :--- |
-| [ViewModelBase](CoAgentLib.Helpers.ViewModelBase.md 'CoAgentLib\.Helpers\.ViewModelBase') | |
+| [ViewModelBase](CoAgentLib.Helpers.ViewModelBase.md 'CoAgentLib\.Helpers\.ViewModelBase') | Base class for view models with property change notification and disposal\. |

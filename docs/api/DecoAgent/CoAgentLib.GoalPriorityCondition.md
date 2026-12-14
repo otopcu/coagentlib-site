@@ -34,10 +34,16 @@ public GoalPriorityCondition(CoAgentLib.DecisionFactSource Source, string Propos
 
 `Source` [DecisionFactSource](CoAgentLib.DecisionFactSource.md 'CoAgentLib\.DecisionFactSource')
 
+The type of record to read\.
+
 <a name='CoAgentLib.GoalPriorityCondition.GoalPriorityCondition(CoAgentLib.DecisionFactSource,string,CoAgentLib.DecisionFactValue).PropositionId'></a>
 
 `PropositionId` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
+The identifier of the proposition\.
+
 <a name='CoAgentLib.GoalPriorityCondition.GoalPriorityCondition(CoAgentLib.DecisionFactSource,string,CoAgentLib.DecisionFactValue).Is'></a>
 
 `Is` [DecisionFactValue](CoAgentLib.DecisionFactValue.md 'CoAgentLib\.DecisionFactValue')
+
+The value that satisfies the condition\.

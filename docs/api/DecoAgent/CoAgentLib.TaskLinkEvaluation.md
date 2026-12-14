@@ -34,19 +34,27 @@ public TaskLinkEvaluation(double Degree, CoAgentLib.TaskEffectCase? AppliedEffec
 
 `Degree` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
 
+The support degree used at runtime\.
+
 <a name='CoAgentLib.TaskLinkEvaluation.TaskLinkEvaluation(double,CoAgentLib.TaskEffectCase,System.Collections.Immutable.ImmutableArray_CoAgentLib.TaskEffectEvaluation_).AppliedEffect'></a>
 
 `AppliedEffect` [TaskEffectCase](CoAgentLib.TaskEffectCase.md 'CoAgentLib\.TaskEffectCase')
 
+The selected effect case, or null when the authored degree applies\.
+
 <a name='CoAgentLib.TaskLinkEvaluation.TaskLinkEvaluation(double,CoAgentLib.TaskEffectCase,System.Collections.Immutable.ImmutableArray_CoAgentLib.TaskEffectEvaluation_).Effects'></a>
 
 `Effects` [System\.Collections\.Immutable\.ImmutableArray&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.immutable.immutablearray-1 'System\.Collections\.Immutable\.ImmutableArray\`1')[TaskEffectEvaluation](CoAgentLib.TaskEffectEvaluation.md 'CoAgentLib\.TaskEffectEvaluation')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.immutable.immutablearray-1 'System\.Collections\.Immutable\.ImmutableArray\`1')
+
+The evaluation of each effect case\.
 
 ## Properties
 
 <a name='CoAgentLib.TaskLinkEvaluation.AppliedEffect'></a>
 
 ### TaskLinkEvaluation\.AppliedEffect Property
+
+The selected effect case, or null when the authored degree applies\.
 
 ```csharp
 public CoAgentLib.TaskEffectCase? AppliedEffect { get; init; }
@@ -60,6 +68,8 @@ public CoAgentLib.TaskEffectCase? AppliedEffect { get; init; }
 
 ### TaskLinkEvaluation\.Degree Property
 
+The support degree used at runtime\.
+
 ```csharp
 public double Degree { get; init; }
 ```
@@ -71,6 +81,8 @@ public double Degree { get; init; }
 <a name='CoAgentLib.TaskLinkEvaluation.Effects'></a>
 
 ### TaskLinkEvaluation\.Effects Property
+
+The evaluation of each effect case\.
 
 ```csharp
 public System.Collections.Immutable.ImmutableArray<CoAgentLib.TaskEffectEvaluation> Effects { get; init; }

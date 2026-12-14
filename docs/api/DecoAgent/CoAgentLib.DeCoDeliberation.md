@@ -34,15 +34,21 @@ public DeCoDeliberation(System.Collections.Generic.IReadOnlyList<CoAgentLib.DeCo
 
 `Decisions` [System\.Collections\.Generic\.IReadOnlyList&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1 'System\.Collections\.Generic\.IReadOnlyList\`1')[DeCoDecision](CoAgentLib.DeCoDecision.md 'CoAgentLib\.DeCoDecision')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1 'System\.Collections\.Generic\.IReadOnlyList\`1')
 
+The solver decisions for goals and actions\.
+
 <a name='CoAgentLib.DeCoDeliberation.DeCoDeliberation(System.Collections.Generic.IReadOnlyList_CoAgentLib.DeCoDecision_,System.Collections.Generic.IReadOnlyDictionary_string,CoAgentLib.GoalPriorityEvaluation_).GoalPriorities'></a>
 
 `GoalPriorities` [System\.Collections\.Generic\.IReadOnlyDictionary&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlydictionary-2 'System\.Collections\.Generic\.IReadOnlyDictionary\`2')[System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')[,](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlydictionary-2 'System\.Collections\.Generic\.IReadOnlyDictionary\`2')[GoalPriorityEvaluation](CoAgentLib.GoalPriorityEvaluation.md 'CoAgentLib\.GoalPriorityEvaluation')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlydictionary-2 'System\.Collections\.Generic\.IReadOnlyDictionary\`2')
+
+The contextual priority evaluations by goal identifier\.
 
 ## Properties
 
 <a name='CoAgentLib.DeCoDeliberation.Decisions'></a>
 
 ### DeCoDeliberation\.Decisions Property
+
+The solver decisions for goals and actions\.
 
 ```csharp
 public System.Collections.Generic.IReadOnlyList<CoAgentLib.DeCoDecision> Decisions { get; init; }
@@ -55,6 +61,8 @@ public System.Collections.Generic.IReadOnlyList<CoAgentLib.DeCoDecision> Decisio
 <a name='CoAgentLib.DeCoDeliberation.GoalPriorities'></a>
 
 ### DeCoDeliberation\.GoalPriorities Property
+
+The contextual priority evaluations by goal identifier\.
 
 ```csharp
 public System.Collections.Generic.IReadOnlyDictionary<string,CoAgentLib.GoalPriorityEvaluation> GoalPriorities { get; init; }

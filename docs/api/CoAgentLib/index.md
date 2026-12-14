@@ -104,4 +104,4 @@ Coherence-Driven Agent Development Library
 
 | Classes | |
 | :--- | :--- |
-| [CRelayCommand](CoAgentLib.Helpers.CRelayCommand.md 'CoAgentLib\.Helpers\.CRelayCommand') | Acquire command whose sole purpose is to  relay its functionality to other objects by invoking delegates\. The default return value for the CanExecute method is 'true'\. |
+| [CRelayCommand](CoAgentLib.Helpers.CRelayCommand.md 'CoAgentLib\.Helpers\.CRelayCommand') | Connects a command source such as a button to an action and an optional availability check\. |

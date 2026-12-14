@@ -37,9 +37,13 @@ public TaskEffectRule(string LinkId, System.Collections.Immutable.ImmutableArray
 
 `LinkId` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
+The identifier of the support link\.
+
 <a name='CoAgentLib.TaskEffectRule.TaskEffectRule(string,System.Collections.Immutable.ImmutableArray_CoAgentLib.TaskEffectCase_).Cases'></a>
 
 `Cases` [System\.Collections\.Immutable\.ImmutableArray&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.immutable.immutablearray-1 'System\.Collections\.Immutable\.ImmutableArray\`1')[TaskEffectCase](CoAgentLib.TaskEffectCase.md 'CoAgentLib\.TaskEffectCase')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.immutable.immutablearray-1 'System\.Collections\.Immutable\.ImmutableArray\`1')
+
+The effect cases to evaluate\.
 
 ## Remarks
 The authored degree applies when no effect case matches\.
@@ -49,6 +53,8 @@ The authored degree applies when no effect case matches\.
 <a name='CoAgentLib.TaskEffectRule.Cases'></a>
 
 ### TaskEffectRule\.Cases Property
+
+The effect cases to evaluate\.
 
 ```csharp
 public System.Collections.Immutable.ImmutableArray<CoAgentLib.TaskEffectCase> Cases { get; init; }
@@ -61,6 +67,8 @@ public System.Collections.Immutable.ImmutableArray<CoAgentLib.TaskEffectCase> Ca
 <a name='CoAgentLib.TaskEffectRule.LinkId'></a>
 
 ### TaskEffectRule\.LinkId Property
+
+The identifier of the support link\.
 
 ```csharp
 public string LinkId { get; init; }

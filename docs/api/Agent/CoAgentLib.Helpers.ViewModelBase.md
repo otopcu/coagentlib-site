@@ -6,6 +6,8 @@ Modified: 2026-12-14
 
 # ViewModelBase Class
 
+Base class for view models with property change notification and disposal\.
+
 ```csharp
 public abstract class ViewModelBase : System.ComponentModel.INotifyPropertyChanged, System.IDisposable
 ```
@@ -23,6 +25,8 @@ Implements [System\.ComponentModel\.INotifyPropertyChanged](https://learn.micros
 
 ### ViewModelBase\.DisplayName Property
 
+Gets or sets the user\-friendly name of this object\.
+
 ```csharp
 public virtual string? DisplayName { get; set; }
 ```
@@ -35,8 +39,8 @@ public virtual string? DisplayName { get; set; }
 
 ### ViewModelBase\.ThrowOnInvalidPropertyName Property
 
-Returns whether an exception is thrown, or if unit Debug\.Fail\(\) is used
-when an invalid property projectName is passed to the VerifyPropertyName method\.
+Returns whether an exception is thrown, or if Debug\.Fail\(\) is used
+when an invalid property name is passed to the VerifyPropertyName method\.
 The default value is false, but subclasses used by unit tests might
 override this property's getter to return true\.
 
@@ -90,13 +94,15 @@ protected virtual void OnPropertyChanged(string propertyName);
 
 `propertyName` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
+The property that has a new value\.
+
 <a name='CoAgentLib.Helpers.ViewModelBase.VerifyPropertyName(string)'></a>
 
 ### ViewModelBase\.VerifyPropertyName\(string\) Method
 
 Warns the developer if this object does not have
-unit public property with the specified projectName\. This
-method does not exist in unit Release build\.
+a public property with the specified name\. This
+method does not exist in a Release build\.
 
 ```csharp
 public void VerifyPropertyName(string propertyName);
@@ -114,7 +120,7 @@ public void VerifyPropertyName(string propertyName);
 
 ### ViewModelBase\.PropertyChanged Event
 
-Raised when unit property on this object has unit new value\.
+Raised when a property on this object has a new value\.
 
 ```csharp
 public event PropertyChangedEventHandler? PropertyChanged;

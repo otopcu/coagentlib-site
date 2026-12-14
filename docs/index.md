@@ -15,6 +15,7 @@ hide:
 <div class="ca-intro"><p>Try the water-sampling model in CoMeta, then follow its decision into a .NET agent. The two thresholds on this page compare recorded runs.</p></div>
 <div class="ca-actions">
 <p><a href="https://cometa-editor.onrender.com/" class="ca-button" target="_blank" rel="noopener noreferrer">Try CoMeta Editor <span class="ca-test">Test version</span></a>
+<a href="installation/" class="ca-text">Install 0.0.0.3</a>
 <a href="manuals/" class="ca-text">Read the manuals</a>
 <a href="https://github.com/sponsors/otopcu" class="ca-sponsor" target="_blank" rel="noopener noreferrer" title="Support CoAgentLib on GitHub Sponsors" aria-label="Sponsor CoAgentLib on GitHub"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.27 2 8.5 2 5.41 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.08C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.41 22 8.5c0 3.77-3.4 6.86-8.55 11.53L12 21.35z"/></svg>Sponsor</a></p>
 </div>
@@ -80,5 +81,5 @@ A patrol agent can use a sensor match as a premise, check whether an observation
 
 <div class="ca-bottom" markdown="1">
 
-CoAgentLib supports .NET 10 and 11. [Browse the API reference](api/index.md). [Explore the local SDK and editor](installation.md) for private models and offline examples. Public NuGet distribution is pending. [Support](support.md) · [Disclaimer](disclaimer.md)
+[Install CoAgentLib 0.0.0.3](installation.md) for .NET 10 or 11. Get the [SDK](https://www.nuget.org/packages/CoAgentLib/0.0.0.3) and [CoMeta Editor](https://www.nuget.org/packages/CoAgentLib.CoMeta.Editor/0.0.0.3) from NuGet.org. [Browse the API reference](api/index.md). [Support](support.md) · [Disclaimer](disclaimer.md)
 </div>

@@ -34,27 +34,39 @@ public PropositionAssessment(string ModelId, CoAgentLib.Proposition Proposition,
 
 `ModelId` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
+The identifier of the model that made the assessment\.
+
 <a name='CoAgentLib.PropositionAssessment.PropositionAssessment(string,CoAgentLib.Proposition,double,System.TimeSpan,System.Collections.Immutable.ImmutableArray_string_).Proposition'></a>
 
 `Proposition` [Proposition](CoAgentLib.Proposition.md 'CoAgentLib\.Proposition')
+
+The assessed proposition\.
 
 <a name='CoAgentLib.PropositionAssessment.PropositionAssessment(string,CoAgentLib.Proposition,double,System.TimeSpan,System.Collections.Immutable.ImmutableArray_string_).Activation'></a>
 
 `Activation` [System\.Double](https://learn.microsoft.com/en-us/dotnet/api/system.double 'System\.Double')
 
+The activation the model assigned to the proposition\.
+
 <a name='CoAgentLib.PropositionAssessment.PropositionAssessment(string,CoAgentLib.Proposition,double,System.TimeSpan,System.Collections.Immutable.ImmutableArray_string_).AssessedAt'></a>
 
 `AssessedAt` [System\.TimeSpan](https://learn.microsoft.com/en-us/dotnet/api/system.timespan 'System\.TimeSpan')
 
+The simulation time of the assessment\.
+
 <a name='CoAgentLib.PropositionAssessment.PropositionAssessment(string,CoAgentLib.Proposition,double,System.TimeSpan,System.Collections.Immutable.ImmutableArray_string_).EvidenceIds'></a>
 
 `EvidenceIds` [System\.Collections\.Immutable\.ImmutableArray&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.immutable.immutablearray-1 'System\.Collections\.Immutable\.ImmutableArray\`1')[System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.immutable.immutablearray-1 'System\.Collections\.Immutable\.ImmutableArray\`1')
+
+The identifiers of the supporting evidence\.
 
 ## Properties
 
 <a name='CoAgentLib.PropositionAssessment.Activation'></a>
 
 ### PropositionAssessment\.Activation Property
+
+The activation the model assigned to the proposition\.
 
 ```csharp
 public double Activation { get; init; }
@@ -68,6 +80,8 @@ public double Activation { get; init; }
 
 ### PropositionAssessment\.AssessedAt Property
 
+The simulation time of the assessment\.
+
 ```csharp
 public System.TimeSpan AssessedAt { get; init; }
 ```
@@ -79,6 +93,8 @@ public System.TimeSpan AssessedAt { get; init; }
 <a name='CoAgentLib.PropositionAssessment.EvidenceIds'></a>
 
 ### PropositionAssessment\.EvidenceIds Property
+
+The identifiers of the supporting evidence\.
 
 ```csharp
 public System.Collections.Immutable.ImmutableArray<string> EvidenceIds { get; init; }
@@ -92,6 +108,8 @@ public System.Collections.Immutable.ImmutableArray<string> EvidenceIds { get; in
 
 ### PropositionAssessment\.ModelId Property
 
+The identifier of the model that made the assessment\.
+
 ```csharp
 public string ModelId { get; init; }
 ```
@@ -103,6 +121,8 @@ public string ModelId { get; init; }
 <a name='CoAgentLib.PropositionAssessment.Proposition'></a>
 
 ### PropositionAssessment\.Proposition Property
+
+The assessed proposition\.
 
 ```csharp
 public CoAgentLib.Proposition Proposition { get; init; }

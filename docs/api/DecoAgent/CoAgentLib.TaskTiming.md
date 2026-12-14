@@ -34,23 +34,33 @@ public TaskTiming(string TaskId, string GoalId, System.TimeSpan Deadline, System
 
 `TaskId` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
+The identifier of the task\.
+
 <a name='CoAgentLib.TaskTiming.TaskTiming(string,string,System.TimeSpan,System.TimeSpan).GoalId'></a>
 
 `GoalId` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
+
+The identifier of the task's primary goal\.
 
 <a name='CoAgentLib.TaskTiming.TaskTiming(string,string,System.TimeSpan,System.TimeSpan).Deadline'></a>
 
 `Deadline` [System\.TimeSpan](https://learn.microsoft.com/en-us/dotnet/api/system.timespan 'System\.TimeSpan')
 
+The simulation time by which the task must finish\.
+
 <a name='CoAgentLib.TaskTiming.TaskTiming(string,string,System.TimeSpan,System.TimeSpan).EstimatedDuration'></a>
 
 `EstimatedDuration` [System\.TimeSpan](https://learn.microsoft.com/en-us/dotnet/api/system.timespan 'System\.TimeSpan')
+
+The expected execution time\.
 
 ## Properties
 
 <a name='CoAgentLib.TaskTiming.Deadline'></a>
 
 ### TaskTiming\.Deadline Property
+
+The simulation time by which the task must finish\.
 
 ```csharp
 public System.TimeSpan Deadline { get; init; }
@@ -64,6 +74,8 @@ public System.TimeSpan Deadline { get; init; }
 
 ### TaskTiming\.EstimatedDuration Property
 
+The expected execution time\.
+
 ```csharp
 public System.TimeSpan EstimatedDuration { get; init; }
 ```
@@ -76,6 +88,8 @@ public System.TimeSpan EstimatedDuration { get; init; }
 
 ### TaskTiming\.GoalId Property
 
+The identifier of the task's primary goal\.
+
 ```csharp
 public string GoalId { get; init; }
 ```
@@ -87,6 +101,8 @@ public string GoalId { get; init; }
 <a name='CoAgentLib.TaskTiming.TaskId'></a>
 
 ### TaskTiming\.TaskId Property
+
+The identifier of the task\.
 
 ```csharp
 public string TaskId { get; init; }

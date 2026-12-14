@@ -6,6 +6,8 @@ Modified: 2026-12-14
 
 # DeCoNetGenerator Class
 
+Converts CoMeta deliberation networks to CoLib DeCo networks\.
+
 ```csharp
 public static class DeCoNetGenerator
 ```
@@ -18,6 +20,8 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 
 ### DeCoNetGenerator\.Generate\(INetwork\) Method
 
+Creates the runtime network for a DeCo model\.
+
 ```csharp
 public static CoLib.DeCo.DeCoNet Generate(CoherenceFramework.CoMeta.INetwork model);
 ```
@@ -28,9 +32,12 @@ public static CoLib.DeCo.DeCoNet Generate(CoherenceFramework.CoMeta.INetwork mod
 
 `model` [INetwork](../CoMeta.Models/CoherenceFramework.CoMeta.INetwork.md 'CoherenceFramework\.CoMeta\.INetwork')
 
+The DeCo network\.
+
 **Returns**
 
-[CoLib\.DeCo\.DeCoNet](https://learn.microsoft.com/en-us/dotnet/api/colib.deco.deconet 'CoLib\.DeCo\.DeCoNet')
+[CoLib\.DeCo\.DeCoNet](https://learn.microsoft.com/en-us/dotnet/api/colib.deco.deconet 'CoLib\.DeCo\.DeCoNet')<br>
+The CoLib network\.
 
 <a name='CoAgentLib.DeCoNetGenerator.GetAuthoredPriority(CoherenceFramework.CoMeta.INetwork,CoherenceFramework.CoMeta.IUnit)'></a>
 

@@ -18,10 +18,16 @@ public enum PlanApplicabilityStatus
 
 `Undetermined` 0
 
+The available evidence does not settle the preconditions\.
+
 <a name='CoAgentLib.PlanApplicabilityStatus.Applicable'></a>
 
 `Applicable` 1
 
+All required preconditions hold\.
+
 <a name='CoAgentLib.PlanApplicabilityStatus.Inapplicable'></a>
 
 `Inapplicable` 2
+
+At least one required precondition fails\.

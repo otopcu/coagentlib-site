@@ -18,11 +18,11 @@ Deliberative coherence for CoMeta models using the CoAgentLib solver.
 | :--- | :--- |
 | [DecisionCondition](CoAgentLib.DecisionCondition.md 'CoAgentLib\.DecisionCondition') | Matches a proposition in the specified part of a decision context\. |
 | [DeCoCapability](CoAgentLib.DeCoCapability.md 'CoAgentLib\.DeCoCapability') | Provides deliberative coherence for a CoMeta network\. |
-| [DeCoDecision](CoAgentLib.DeCoDecision.md 'CoAgentLib\.DeCoDecision') | |
-| [DeCoDecisionRunner](CoAgentLib.DeCoDecisionRunner.md 'CoAgentLib\.DeCoDecisionRunner') | |
+| [DeCoDecision](CoAgentLib.DeCoDecision.md 'CoAgentLib\.DeCoDecision') | Reports the settled activation of a goal or action and whether it is accepted\. |
+| [DeCoDecisionRunner](CoAgentLib.DeCoDecisionRunner.md 'CoAgentLib\.DeCoDecisionRunner') | Evaluates CoMeta deliberation networks with the DeCo solver\. |
 | [DeCoDeliberation](CoAgentLib.DeCoDeliberation.md 'CoAgentLib\.DeCoDeliberation') | Contains solver decisions and the effective priorities evaluated from context\. |
-| [DeCoModelManager](CoAgentLib.DeCoModelManager.md 'CoAgentLib\.DeCoModelManager') | |
-| [DeCoNetGenerator](CoAgentLib.DeCoNetGenerator.md 'CoAgentLib\.DeCoNetGenerator') | |
+| [DeCoModelManager](CoAgentLib.DeCoModelManager.md 'CoAgentLib\.DeCoModelManager') | Loads and saves CoMeta networks\. |
+| [DeCoNetGenerator](CoAgentLib.DeCoNetGenerator.md 'CoAgentLib\.DeCoNetGenerator') | Converts CoMeta deliberation networks to CoLib DeCo networks\. |
 | [GoalPriorityCondition](CoAgentLib.GoalPriorityCondition.md 'CoAgentLib\.GoalPriorityCondition') | Specifies a condition for applying a goal priority\. |
 | [GoalPriorityConditionResult](CoAgentLib.GoalPriorityConditionResult.md 'CoAgentLib\.GoalPriorityConditionResult') | Reports the actual context value tested by a goal priority condition\. |
 | [GoalPriorityEvaluation](CoAgentLib.GoalPriorityEvaluation.md 'CoAgentLib\.GoalPriorityEvaluation') | Reports the priority supplied to the solver and the conditions that determined it\. |

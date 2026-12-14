@@ -34,23 +34,33 @@ public PlanApplicability(string TaskId, CoAgentLib.PlanApplicabilityStatus Statu
 
 `TaskId` [System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')
 
+The identifier of the assessed task\.
+
 <a name='CoAgentLib.PlanApplicability.PlanApplicability(string,CoAgentLib.PlanApplicabilityStatus,System.TimeSpan,System.Collections.Immutable.ImmutableArray_string_).Status'></a>
 
 `Status` [PlanApplicabilityStatus](CoAgentLib.PlanApplicabilityStatus.md 'CoAgentLib\.PlanApplicabilityStatus')
+
+The state of the required preconditions\.
 
 <a name='CoAgentLib.PlanApplicability.PlanApplicability(string,CoAgentLib.PlanApplicabilityStatus,System.TimeSpan,System.Collections.Immutable.ImmutableArray_string_).AssessedAt'></a>
 
 `AssessedAt` [System\.TimeSpan](https://learn.microsoft.com/en-us/dotnet/api/system.timespan 'System\.TimeSpan')
 
+The simulation time of the assessment\.
+
 <a name='CoAgentLib.PlanApplicability.PlanApplicability(string,CoAgentLib.PlanApplicabilityStatus,System.TimeSpan,System.Collections.Immutable.ImmutableArray_string_).EvidenceIds'></a>
 
 `EvidenceIds` [System\.Collections\.Immutable\.ImmutableArray&lt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.immutable.immutablearray-1 'System\.Collections\.Immutable\.ImmutableArray\`1')[System\.String](https://learn.microsoft.com/en-us/dotnet/api/system.string 'System\.String')[&gt;](https://learn.microsoft.com/en-us/dotnet/api/system.collections.immutable.immutablearray-1 'System\.Collections\.Immutable\.ImmutableArray\`1')
+
+The identifiers of the evidence for the status\.
 
 ## Properties
 
 <a name='CoAgentLib.PlanApplicability.AssessedAt'></a>
 
 ### PlanApplicability\.AssessedAt Property
+
+The simulation time of the assessment\.
 
 ```csharp
 public System.TimeSpan AssessedAt { get; init; }
@@ -64,6 +74,8 @@ public System.TimeSpan AssessedAt { get; init; }
 
 ### PlanApplicability\.EvidenceIds Property
 
+The identifiers of the evidence for the status\.
+
 ```csharp
 public System.Collections.Immutable.ImmutableArray<string> EvidenceIds { get; init; }
 ```
@@ -76,6 +88,8 @@ public System.Collections.Immutable.ImmutableArray<string> EvidenceIds { get; in
 
 ### PlanApplicability\.Status Property
 
+The state of the required preconditions\.
+
 ```csharp
 public CoAgentLib.PlanApplicabilityStatus Status { get; init; }
 ```
@@ -87,6 +101,8 @@ public CoAgentLib.PlanApplicabilityStatus Status { get; init; }
 <a name='CoAgentLib.PlanApplicability.TaskId'></a>
 
 ### PlanApplicability\.TaskId Property
+
+The identifier of the assessed task\.
 
 ```csharp
 public string TaskId { get; init; }
